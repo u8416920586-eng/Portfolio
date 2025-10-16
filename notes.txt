@@ -1,0 +1,9 @@
+Note( vi venter med å få til loading screen)
+
+1. i want the page to start with a loader 
+
+2. After that, the main page pops up with a little about myself, then my experience, completed jobs and info.
+
+
+
+

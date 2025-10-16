@@ -1,0 +1,121 @@
+
+
+header{
+    background-color: sandybrown;
+    border: solid 2px green;
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+height: 50px;
+}
+
+body{
+    background-color: #e26d5c;
+}
+
+.button1:{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: aqua;
+font-size:large;
+}
+
+
+.button2:{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: #e333eafd;
+font-size:large;
+}
+
+
+.button1:hover{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: aqua;
+font-size:large;
+}
+
+
+.button2:hover{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: #e333eafd;
+font-size:large;
+}
+
+h1{
+display: flex;
+justify-content: center;
+color: #ffe1a8;
+}
+
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  background-color: #e26d5c;
+}
+
+
+section {
+  display: flex;
+  justify-content: center;
+  width: 80vw;
+  height: 80vh;
+  gap: 40px;
+  align-items: center;
+  background-color: #ffe1a8;
+  border-radius: 20px;
+}
+
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+   
+    }
+.fish:hover{
+       transform: scale(2);
+    }
+.bowdrill:hover{
+    transform: scale(2);
+}
+.teatime:hover{
+     transform: scale(2);
+}   
+.fire:hover{
+    
+    transform: scale(2);
+}
+.blåbær:hover{
+   
+   transform: scale(2);
+}
+.dirtydog:hover{
+     transform: scale(2);
+}
+
+footer{
+    background-color: sandybrown;
+    border: solid 2px green;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    height: 50px;
+}

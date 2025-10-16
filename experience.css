@@ -1,0 +1,78 @@
+
+
+header{
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+
+}
+ 
+
+.button1:{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: aqua;
+font-size:large;
+
+}
+
+
+.button2:{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: #e333eafd;
+font-size:large;
+}
+
+.button1:hover{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: aqua;
+font-size:large;
+
+}
+.button2:hover{
+border-radius: 25%;
+align-self: center;
+text-align: center;
+font-size: 2rem;
+color: black;
+background-color: #e333eafd;
+font-size:large;
+}
+
+
+
+h1{
+    font-size: 40px;
+text-align: left;
+margin-left: 15%;
+}
+
+h2{
+    font-size: 30px;
+    text-align: left;
+    margin-left: 35%;
+}
+
+
+h3{
+    color: aliceblue;
+    font-size: 50px;
+    justify-self: center;
+margin-top: 17%;
+.underline-text {
+  text-decoration: underline;
+  color: aliceblue;
+  background-color: aliceblue;
+}
+}
